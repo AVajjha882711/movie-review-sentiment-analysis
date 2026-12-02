@@ -216,6 +216,15 @@ tempCodeRunnerFile.py
 
 # Marimo
 marimo/_static/
+
+# Dataset
+reviews_dataset.csv
+reviews_dataset(1).csv
+IMDB Dataset.csv
+
+# Saved machine learning models
+*.pkl
+*.joblib
 marimo/_lsp/
 __marimo__/
 
