@@ -51,4 +51,60 @@ The final model achieved a recorded test accuracy of **92.17%**.
 
 | Actual / Predicted | Negative | Positive |
 |---|---:|---:|
-|
+| Negative | 4,572 | 428 |
+| Positive | 355 | 4,645 |
+
+## Technologies Used
+
+- Python
+- Pandas
+- Scikit-learn
+- Natural Language Processing
+- TF-IDF
+- Logistic Regression
+- Linear Support Vector Classification
+
+## Repository Structure
+
+- `sa_v1.py` — TF-IDF with Logistic Regression.
+- `sa_v2.py` — Final sentiment classification model using LinearSVC.
+- `requirements.txt` — Project dependencies.
+- `README.md` — Project documentation.
+
+## Installation and Usage
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Download the dataset from Kaggle using the link provided above. Extract the CSV file, rename it to `reviews_dataset.csv` and place it in the repository's root directory.
+
+Run either model:
+
+```bash
+python sa_v1.py
+python sa_v2.py
+```
+
+Both scripts output the accuracy, confusion matrix and classification report.
+
+## Limitations
+
+The model may struggle with:
+
+- Sarcasm and irony.
+- Reviews containing mixed opinions.
+- Context-dependent expressions.
+- Reviews where the overall sentiment becomes clear only towards the end.
+
+## Reproducibility
+
+The dataset used during development has been verified against the linked Kaggle dataset, including review texts, sentiment labels and row ordering.
+
+Exact reproduction of the recorded results may depend on compatible library versions.
+
+## Licence
+
+The source code is released under the MIT Licence. The dataset is not distributed with this repository and remains subject to its original terms of use.
